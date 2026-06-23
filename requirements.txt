@@ -1,0 +1,30 @@
+
+# REQUIREMENTS — Scraper Bible Audio Ngambaye (SBA2015)
+# Projet Master IA — Traduction Speech-to-Speech Ngambaye ↔ Français
+
+# Installation :
+#   pip install -r requirements.txt
+#
+# Prérequis système (à installer séparément) :
+#   Ubuntu/Debian : sudo apt-get install ffmpeg
+#   Mac           : brew install ffmpeg
+#   Windows       : https://ffmpeg.org/download.html
+
+
+# ── Requêtes HTTP & scraping 
+requests>=2.31.0          # Appels API Bible Brain (avec retry automatique)
+urllib3>=2.0.0            # Backend HTTP pour requests (retry, pooling)
+
+#  Traitement audio 
+pydub>=0.25.1             # Conversion MP3 → WAV, normalisation (requiert ffmpeg)
+
+# Interface & progression 
+tqdm>=4.66.0              # Barre de progression pour la conversion audio
+
+# ── Utilitaires standard (inclus dans Python 3.x — listés pour clarté) ───────
+ # csv                     # Génération du metadata.csv (stdlib)
+ # json                    # Parsing des réponses API (stdlib)
+ # pathlib                 # Gestion des chemins de fichiers (stdlib)
+ # logging                 # Journalisation (stdlib)
+ # argparse                # Arguments en ligne de commande (stdlib)
+ # os, sys ,time           # Utilitaires système (stdlib)
